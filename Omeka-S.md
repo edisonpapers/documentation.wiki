@@ -229,12 +229,14 @@ This [screencast](https://vimeo.com/290924872) gives further information on usin
 
 Omeka-S is built as a “multi-site system”. Think of Omeka-S as having two distinct and separate areas - the internal system which is used by staff, and the public system which is viewed on the web by users. Internally, there is just one site and one collection of all items and item sets. Externally, you must configure Omeka-S to display a certain set of resources on a particular site. The Edison Papers has one main site acting as the search and discovery interface for the entire collection of documents and folders within the archive. Beyond that, there are plans to use additional sites as exhibits. In the future, it is also possible to build new collections independently from the main document collection, for example Outside Repositories might become its own site, or Motion Picture Catalogs, or Patents. 
 
-VIEWING ALL SITES
+### Viewing all sites 
+
 Choose Sites from the left navigation area to view a listing of all sites. Use the pencil icon to “open” a particular site.
 
 ![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management07.png)
 
-MAIN SITE
+### “Main” site 
+
 The “main site” is titled “Thomas A. Edison Papers Digital Edition” and is the site that appears when loading https://edisondigital.rutgers.edu/. All other sites would be in a sub-directory, e.g. edisondigital.rutgers.edu/exhibit1.
 
 ![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management18.png)
@@ -254,14 +256,6 @@ Theme | Edit theme settings | Choose the site’s theme and control any availabl
 Metadata Browse |   | Choose which metadata fields are clickable in the item metadata
 
 </div></b>
-
-### Viewing all sites 
-
-`coming soon...`
-
-### “Main” site 
-
-`coming soon...`
 
 ### Exhibits 
 
