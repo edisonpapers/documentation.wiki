@@ -183,7 +183,7 @@ Open any item that is in process or completed and click Transcribe. From here yo
 
 ## Troubleshooting
 
-**_What if there are no items in my scripto project? _**
+**_What if there are no items in my scripto project?_**
 
 ![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto12.png)
 
