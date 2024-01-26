@@ -325,7 +325,7 @@ Universal Viewertroubleshooting | Integrates the Universal Viewer in order to cr
 `coming soon...`
 
 
-Field Name | Required? (Y/N) | Editable after upload? (Y/N
+Field Name | Required? (Y / N) | Editable after upload? (Y / N
 ) | Description/Note
 -- | -- | -- | --
 Page Title | Y | Y | The Title of the Document
